@@ -1,0 +1,14 @@
+{
+  "name": "vision-camera-image-labeler",
+  "version": "1.0.0",
+  "description": "VisionCamera Frame Processor Plugin for image labeling using MLKit",
+  "main": "src/index.ts",
+  "react-native": "src/index.ts",
+  "source": "src/index.ts",
+  "private": true,
+  "peerDependencies": {
+    "react": "*",
+    "react-native": "*",
+    "react-native-vision-camera": "*"
+  }
+}
